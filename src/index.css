@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: "Helvetica Neue", Helvetica, "Inter", Arial, sans-serif;
+    background-color: #050505;
+    color: #E5E5E5;
+  }
+}
+
+.font-display {
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  letter-spacing: -0.04em;
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+/* Bold Typography theme utility helpers */
+.tracking-ultra {
+  letter-spacing: 0.4em;
+}
+
+.tracking-sovereign {
+  letter-spacing: 0.2em;
+}
+
+/* Fluid scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+::-webkit-scrollbar-thumb {
+  background: #262626;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #F27D26;
+}

@@ -1,0 +1,1574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>D9 Enigma: Sacred Frequency Healer & Lotus Piano | Fluid Motion TV</title>
+  <meta name="description" content="Sovereign 432 Hz Sound Engine, Solfeggio Harmonic Drone Resonator, Binaural Brainwave Generator, and Kinetic Focus Instrument by Fluid Motion TV." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Syne:wght@700;800;900&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #070707;
+      --card: #0f0f10;
+      --card-border: rgba(255, 255, 255, 0.12);
+      --accent: #F27D26;
+      --accent-glow: rgba(242, 125, 38, 0.25);
+      --text: #F3F4F6;
+      --text-muted: #9CA3AF;
+      --font-display: 'Syne', sans-serif;
+      --font-body: 'Plus Jakarta Sans', sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: var(--font-body);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow-x: hidden;
+      line-height: 1.5;
+    }
+
+    /* Subtle background grid & ambient glow */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image: 
+        radial-gradient(circle at 50% 0%, rgba(242, 125, 38, 0.12), transparent 50%),
+        linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+      background-size: 100% 100%, 40px 40px, 40px 40px;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    header {
+      position: relative;
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 24px;
+      border-bottom: 1px solid var(--card-border);
+      background: rgba(10, 10, 10, 0.85);
+      backdrop-filter: blur(12px);
+    }
+
+    .brand-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .brand-icon {
+      width: 34px;
+      height: 34px;
+      background: var(--accent);
+      color: #000;
+      display: grid;
+      place-items: center;
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: 15px;
+      letter-spacing: -0.5px;
+      box-shadow: 0 0 16px var(--accent-glow);
+    }
+
+    .brand-text h1 {
+      font-family: var(--font-display);
+      font-size: 16px;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      line-height: 1.1;
+    }
+
+    .brand-text p {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: var(--accent);
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn-outline {
+      padding: 8px 14px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--card-border);
+      color: var(--text);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+
+    .btn-outline:hover {
+      background: rgba(255, 255, 255, 0.1);
+      border-color: rgba(255, 255, 255, 0.3);
+      color: #fff;
+    }
+
+    .btn-accent {
+      padding: 8px 16px;
+      background: var(--accent);
+      border: 1px solid var(--accent);
+      color: #000;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      box-shadow: 0 4px 14px var(--accent-glow);
+      transition: all 0.2s;
+    }
+
+    .btn-accent:hover {
+      background: #ff8e38;
+      box-shadow: 0 6px 20px rgba(242, 125, 38, 0.4);
+      transform: translateY(-1px);
+    }
+
+    /* Main Container */
+    main {
+      position: relative;
+      z-index: 1;
+      max-width: 1200px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 24px 16px 60px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    /* Hero bar with Status & Visualizer */
+    .top-panel {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      padding: 20px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 840px) {
+      .top-panel {
+        grid-template-columns: 340px 1fr;
+        align-items: center;
+      }
+    }
+
+    .status-block {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 1.5px;
+      color: var(--accent);
+      text-transform: uppercase;
+    }
+
+    .pulsing-dot {
+      width: 8px;
+      height: 8px;
+      background: var(--accent);
+      border-radius: 50%;
+      box-shadow: 0 0 10px var(--accent);
+      animation: pulse 1.8s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.85); }
+    }
+
+    .status-block h2 {
+      font-family: var(--font-display);
+      font-size: 26px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: -0.5px;
+      color: #fff;
+    }
+
+    .status-block p {
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.4;
+    }
+
+    .visualizer-card {
+      background: #000;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      position: relative;
+      height: 110px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    #visualizer-canvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .visualizer-overlay {
+      position: absolute;
+      bottom: 8px;
+      left: 12px;
+      right: 12px;
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: rgba(255, 255, 255, 0.5);
+      pointer-events: none;
+    }
+
+    /* Master Controls Bar */
+    .controls-strip {
+      background: #0b0b0c;
+      border: 1px solid var(--card-border);
+      padding: 12px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .control-group {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .control-label {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      letter-spacing: 1px;
+    }
+
+    .tune-toggle {
+      display: inline-flex;
+      background: #000;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      padding: 2px;
+    }
+
+    .tune-btn {
+      padding: 4px 10px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .tune-btn.active {
+      background: var(--accent);
+      color: #000;
+      font-weight: 700;
+    }
+
+    .vol-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+    }
+
+    .vol-slider {
+      width: 90px;
+      accent-color: var(--accent);
+      cursor: pointer;
+    }
+
+    /* Tabs Navigation */
+    .nav-tabs {
+      display: flex;
+      gap: 4px;
+      border-bottom: 1px solid var(--card-border);
+      padding-bottom: 0;
+      overflow-x: auto;
+    }
+
+    .tab-btn {
+      background: transparent;
+      border: 1px solid transparent;
+      border-bottom: none;
+      color: var(--text-muted);
+      padding: 12px 20px;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.2s;
+      white-space: nowrap;
+    }
+
+    .tab-btn:hover {
+      color: #fff;
+      background: rgba(255, 255, 255, 0.03);
+    }
+
+    .tab-btn.active {
+      color: var(--accent);
+      background: var(--card);
+      border-color: var(--card-border);
+      border-bottom: 2px solid var(--accent);
+    }
+
+    /* Section Views */
+    .view-content {
+      display: none;
+    }
+
+    .view-content.active {
+      display: block;
+    }
+
+    /* Solfeggio Grid */
+    .solfeggio-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .freq-card {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      padding: 16px;
+      cursor: pointer;
+      transition: all 0.2s;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .freq-card:hover {
+      border-color: rgba(255, 255, 255, 0.3);
+      transform: translateY(-2px);
+    }
+
+    .freq-card.selected {
+      border-color: var(--accent);
+      background: rgba(242, 125, 38, 0.08);
+      box-shadow: 0 0 20px rgba(242, 125, 38, 0.15);
+    }
+
+    .freq-card-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin-bottom: 6px;
+    }
+
+    .freq-hz {
+      font-family: var(--font-display);
+      font-size: 24px;
+      font-weight: 800;
+      color: #fff;
+    }
+
+    .freq-badge {
+      font-family: var(--font-mono);
+      font-size: 9px;
+      padding: 2px 6px;
+      background: rgba(255, 255, 255, 0.06);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .freq-name {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 4px;
+    }
+
+    .freq-chakra {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+
+    .freq-attr {
+      font-size: 10px;
+      color: rgba(255, 255, 255, 0.5);
+      line-height: 1.3;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      padding-top: 8px;
+    }
+
+    /* Binaural Options */
+    .binaural-section {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      padding: 20px;
+      margin-bottom: 24px;
+    }
+
+    .binaural-title {
+      font-family: var(--font-display);
+      font-size: 16px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #fff;
+      margin-bottom: 4px;
+    }
+
+    .binaural-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+
+    .binaural-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 10px;
+    }
+
+    .binaural-btn {
+      background: #080808;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 12px;
+      text-align: left;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .binaural-btn:hover {
+      border-color: rgba(255, 255, 255, 0.3);
+    }
+
+    .binaural-btn.active {
+      border-color: var(--accent);
+      background: rgba(242, 125, 38, 0.1);
+    }
+
+    .binaural-btn h4 {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 2px;
+    }
+
+    .binaural-btn p {
+      font-size: 10px;
+      color: var(--text-muted);
+    }
+
+    /* Drone Master Play Trigger */
+    .drone-play-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      background: #000;
+      border: 1px solid var(--accent);
+      padding: 18px 24px;
+      box-shadow: 0 0 30px rgba(242, 125, 38, 0.15);
+    }
+
+    .drone-info h3 {
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: #fff;
+    }
+
+    .drone-info p {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--accent);
+      margin-top: 2px;
+    }
+
+    .drone-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn-large-play {
+      padding: 12px 28px;
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      background: var(--accent);
+      color: #000;
+      border: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 4px 20px var(--accent-glow);
+      transition: all 0.2s;
+    }
+
+    .btn-large-play:hover {
+      background: #ff8e38;
+      transform: scale(1.02);
+    }
+
+    .btn-large-play.playing {
+      background: #e11d48;
+      color: #fff;
+      box-shadow: 0 4px 20px rgba(225, 29, 72, 0.3);
+    }
+
+    /* Lotus Piano UI */
+    .piano-container {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .piano-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .piano-keys-wrapper {
+      position: relative;
+      overflow-x: auto;
+      padding-bottom: 8px;
+      background: #000;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 16px;
+    }
+
+    .piano-keys {
+      display: flex;
+      height: 190px;
+      position: relative;
+      user-select: none;
+      min-width: 620px;
+    }
+
+    .key-white {
+      flex: 1;
+      background: #e5e5e5;
+      color: #111;
+      border: 1px solid #999;
+      border-radius: 0 0 4px 4px;
+      position: relative;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      align-items: center;
+      padding-bottom: 8px;
+      transition: background 0.1s, transform 0.1s;
+      z-index: 1;
+    }
+
+    .key-white:hover {
+      background: #ffffff;
+    }
+
+    .key-white.active, .key-white:active {
+      background: #F27D26;
+      color: #000;
+      transform: translateY(2px);
+    }
+
+    .key-black {
+      position: absolute;
+      width: 5.5%;
+      height: 60%;
+      background: #111;
+      color: #fff;
+      border: 1px solid #333;
+      border-radius: 0 0 3px 3px;
+      z-index: 2;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      align-items: center;
+      padding-bottom: 6px;
+      transition: background 0.1s, transform 0.1s;
+    }
+
+    .key-black:hover {
+      background: #222;
+    }
+
+    .key-black.active, .key-black:active {
+      background: #F27D26;
+      color: #000;
+      transform: translateY(2px);
+    }
+
+    .key-label {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .key-hotkey {
+      font-family: var(--font-mono);
+      font-size: 8px;
+      opacity: 0.7;
+    }
+
+    /* Kinetic Spinner UI */
+    .spinner-view-wrap {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      padding: 30px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      text-align: center;
+    }
+
+    .spinner-disc {
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      position: relative;
+      background: conic-gradient(
+        from 0deg,
+        #F27D26 0deg 60deg,
+        #111 60deg 120deg,
+        #F27D26 120deg 180deg,
+        #111 180deg 240deg,
+        #F27D26 240deg 300deg,
+        #111 300deg 360deg
+      );
+      box-shadow: 0 0 40px rgba(242, 125, 38, 0.25);
+      cursor: grab;
+      user-select: none;
+      transition: transform 0.05s linear;
+    }
+
+    .spinner-disc:active {
+      cursor: grabbing;
+    }
+
+    .spinner-center {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      background: #000;
+      border: 2px solid var(--accent);
+      display: grid;
+      place-items: center;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .spinner-stats {
+      display: flex;
+      gap: 24px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+    }
+
+    .spinner-stat-val {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--accent);
+    }
+
+    /* Presets Quick Strip */
+    .presets-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 20px;
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid var(--card-border);
+    }
+
+    .preset-pill {
+      padding: 6px 14px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: #fff;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .preset-pill:hover {
+      background: var(--accent);
+      color: #000;
+      border-color: var(--accent);
+    }
+
+    /* GitHub Pages & Export Info Card */
+    .github-export-card {
+      background: linear-gradient(135deg, rgba(242, 125, 38, 0.05) 0%, rgba(15, 15, 16, 0.95) 100%);
+      border: 1px solid var(--accent);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .github-export-card h3 {
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: #fff;
+    }
+
+    .code-box {
+      background: #000;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 12px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: #a3e635;
+      overflow-x: auto;
+      user-select: all;
+    }
+
+    /* Footer */
+    footer {
+      position: relative;
+      z-index: 10;
+      margin-top: auto;
+      border-top: 1px solid var(--card-border);
+      padding: 24px;
+      text-align: center;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--text-muted);
+      background: #050505;
+    }
+
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation Header -->
+  <header>
+    <a href="/" class="brand-wrap">
+      <div class="brand-icon">D9</div>
+      <div class="brand-text">
+        <h1>D9 Enigma Healer</h1>
+        <p>Fluid Motion TV • Sovereign Audio</p>
+      </div>
+    </a>
+
+    <div class="header-actions">
+      <a href="/" class="btn-outline">← Back To Toolkit</a>
+      <button id="btn-export-standalone" class="btn-accent">
+        Download HTML
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main>
+
+    <!-- Top Status & Canvas Visualizer -->
+    <div class="top-panel">
+      <div class="status-block">
+        <div class="status-badge">
+          <span class="pulsing-dot"></span>
+          <span id="audio-status-label">Engine Ready • Click To Harmonize</span>
+        </div>
+        <h2 id="current-title-label">432 Hz Sovereign Core</h2>
+        <p id="current-desc-label">Universal cosmic harmonic tuning for deep cognitive clarity, biological flow, and mental stillness.</p>
+      </div>
+
+      <div class="visualizer-card">
+        <canvas id="visualizer-canvas"></canvas>
+        <div class="visualizer-overlay">
+          <span>OSCILLOSCOPE WAVEFORM</span>
+          <span id="canvas-freq-indicator">432.0 HZ • SINE HARMONIC</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Master Controls Strip -->
+    <div class="controls-strip">
+      <div class="control-group">
+        <span class="control-label">Tuning Reference:</span>
+        <div class="tune-toggle">
+          <button id="btn-tune-432" class="tune-btn active" onclick="setMasterTuning(432)">432 Hz (Sovereign)</button>
+          <button id="btn-tune-440" class="tune-btn" onclick="setMasterTuning(440)">440 Hz (Standard)</button>
+        </div>
+      </div>
+
+      <div class="control-group">
+        <span class="control-label">Waveform:</span>
+        <div class="tune-toggle">
+          <button id="wave-sine" class="tune-btn active" onclick="setWaveform('sine')">Sine</button>
+          <button id="wave-triangle" class="tune-btn" onclick="setWaveform('triangle')">Triangle</button>
+        </div>
+      </div>
+
+      <div class="control-group vol-wrap">
+        <span class="control-label">Volume:</span>
+        <input type="range" id="master-volume-slider" class="vol-slider" min="0" max="1" step="0.01" value="0.75" oninput="updateMasterVolume(this.value)" />
+        <span id="vol-display-val" style="font-family: var(--font-mono); font-size: 10px;">75%</span>
+      </div>
+    </div>
+
+    <!-- Quick Sound Presets -->
+    <div class="presets-bar">
+      <span class="control-label" style="margin-right: 6px;">Instant Presets:</span>
+      <button class="preset-pill" onclick="applyPreset(432, 10, 'sine', 'Alpha Deep Work (432 Hz + 10 Hz Alpha)')">⚡ Deep Work Flow</button>
+      <button class="preset-pill" onclick="applyPreset(528, 6, 'sine', 'DNA Cellular Harmony (528 Hz + 6 Hz Theta)')">🧬 Cellular Reset</button>
+      <button class="preset-pill" onclick="applyPreset(174, 2, 'triangle', 'Root Grounding (174 Hz + 2 Hz Delta)')">🌲 Root Grounding</button>
+      <button class="preset-pill" onclick="applyPreset(963, 40, 'sine', 'Pineal Awakening (963 Hz + 40 Hz Gamma)')">👁️ Pineal Gamma</button>
+      <button class="preset-pill" onclick="playSacredChime()">🔔 Sacred Lotus Chime</button>
+    </div>
+
+    <!-- Navigation Tabs -->
+    <div class="nav-tabs">
+      <button id="tab-drone" class="tab-btn active" onclick="switchTab('drone')">
+        <span>Solfeggio Resonator</span>
+      </button>
+      <button id="tab-piano" class="tab-btn" onclick="switchTab('piano')">
+        <span>Lotus Piano</span>
+      </button>
+      <button id="tab-spinner" class="tab-btn" onclick="switchTab('spinner')">
+        <span>Kinetic Fidget Spinner</span>
+      </button>
+      <button id="tab-github" class="tab-btn" onclick="switchTab('github')">
+        <span>GitHub Pages Deploy</span>
+      </button>
+    </div>
+
+    <!-- TAB 1: SOLFEGGIO DRONE GENERATOR -->
+    <div id="view-drone" class="view-content active">
+      
+      <!-- Solfeggio 10 Frequencies Grid -->
+      <div class="solfeggio-grid" id="frequencies-grid">
+        <!-- Rendered by JavaScript -->
+      </div>
+
+      <!-- Binaural Brainwave Selector -->
+      <div class="binaural-section">
+        <h3 class="binaural-title">Binaural Brainwave Pulsation (Stereo Headphones Recommended)</h3>
+        <p class="binaural-sub">Injects a microscopic frequency delta between left and right ears to induce target mental states.</p>
+        
+        <div class="binaural-grid">
+          <button class="binaural-btn" onclick="setBinauralBeat(0, this)">
+            <h4>Harmonic (0 Hz)</h4>
+            <p>Pure single frequency tone</p>
+          </button>
+          <button class="binaural-btn" onclick="setBinauralBeat(2, this)">
+            <h4>Delta (2.0 Hz)</h4>
+            <p>Deep sleep, somatic healing & release</p>
+          </button>
+          <button class="binaural-btn" onclick="setBinauralBeat(6, this)">
+            <h4>Theta (6.0 Hz)</h4>
+            <p>Subconscious reprogramming & intuition</p>
+          </button>
+          <button class="binaural-btn active" onclick="setBinauralBeat(10, this)">
+            <h4>Alpha (10.0 Hz)</h4>
+            <p>Relaxed alertness & D9 flow state</p>
+          </button>
+          <button class="binaural-btn" onclick="setBinauralBeat(40, this)">
+            <h4>Gamma (40.0 Hz)</h4>
+            <p>High cognitive torque & insight</p>
+          </button>
+        </div>
+      </div>
+
+      <!-- Master Drone Play Bar -->
+      <div class="drone-play-bar">
+        <div class="drone-info">
+          <h3 id="drone-playing-title">Ready To Resonate</h3>
+          <p id="drone-playing-meta">432 Hz Sovereign Core + 10.0 Hz Alpha Beat</p>
+        </div>
+        <div class="drone-actions">
+          <button id="btn-master-play" class="btn-large-play" onclick="toggleContinuousDrone()">
+            <span id="play-btn-text">Start Resonator</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 2: LOTUS PIANO -->
+    <div id="view-piano" class="view-content">
+      <div class="piano-container">
+        <div class="piano-top">
+          <div>
+            <h3 style="font-family: var(--font-display); font-size: 18px; font-weight: 800; text-transform: uppercase;">
+              Lotus Harmonizer Keyboard
+            </h3>
+            <p style="font-size: 12px; color: var(--text-muted);">
+              Use your mouse, touch screen, or physical computer keyboard (Keys A through ; and 1 through 9).
+            </p>
+          </div>
+          <div style="display: flex; gap: 8px;">
+            <button class="btn-outline" onclick="playArpeggio()">Auto Arpeggio</button>
+            <button id="sustain-btn" class="btn-outline" onclick="toggleSustain()">Sustain: OFF</button>
+          </div>
+        </div>
+
+        <div class="piano-keys-wrapper">
+          <div class="piano-keys" id="piano-keyboard">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 3: KINETIC SPINNER -->
+    <div id="view-spinner" class="view-content">
+      <div class="spinner-view-wrap">
+        <div class="spinner-disc" id="spinner-element">
+          <div class="spinner-center">
+            <span id="spinner-rpm">0 RPM</span>
+          </div>
+        </div>
+
+        <div class="spinner-stats">
+          <div>
+            <span style="font-size: 10px; color: var(--text-muted); display: block;">ROTATIONS</span>
+            <span class="spinner-stat-val" id="spinner-rotations">0</span>
+          </div>
+          <div>
+            <span style="font-size: 10px; color: var(--text-muted); display: block;">FOCUS DURATION</span>
+            <span class="spinner-stat-val" id="spinner-timer">00:00</span>
+          </div>
+        </div>
+
+        <p style="font-size: 12px; color: var(--text-muted); max-width: 440px;">
+          Click and drag with your mouse or swipe with your finger to spin the sacred geometry disc. Kinetic focus entrains the nervous system during deep-work thinking breaks.
+        </p>
+      </div>
+    </div>
+
+    <!-- TAB 4: GITHUB PAGES DEPLOYMENT -->
+    <div id="view-github" class="view-content">
+      <div class="github-export-card">
+        <h3>Deploying to GitHub Pages (<span style="color: var(--accent);">D9Enigma</span>)</h3>
+        <p style="font-size: 13px; color: var(--text-muted);">
+          To host this exact healer on your GitHub Pages address: <br />
+          <code style="color: #fff; background: rgba(0,0,0,0.4); padding: 2px 6px; border: 1px solid var(--card-border);">
+            https://fluidmotiontv-oss.github.io/D9Enigma/healer/index.html
+          </code>
+        </p>
+
+        <ol style="font-size: 12px; color: #ccc; margin-left: 20px; line-height: 1.8;">
+          <li>Create a repository named <strong>D9Enigma</strong> under your GitHub account or organization (<code>fluidmotiontv-oss/D9Enigma</code>).</li>
+          <li>Inside the repo, create a folder named <strong>healer/</strong> and place this downloaded <strong>index.html</strong> file inside it.</li>
+          <li>Go to <strong>Settings &rarr; Pages</strong> in your GitHub repository, choose <strong>Deploy from a branch</strong> (Branch: <code>main</code>, Folder: <code>/ (root)</code>), and click <strong>Save</strong>.</li>
+          <li>Within 60 seconds, your site will be live at <code>https://fluidmotiontv-oss.github.io/D9Enigma/healer/index.html</code>!</li>
+        </ol>
+
+        <div style="margin-top: 10px;">
+          <button class="btn-accent" onclick="downloadSelfFile()">
+            Download Standalone index.html
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 The Sovereign Toolkit • Fluid Motion TV. All frequencies tuned with mathematically pure harmonics.</p>
+  </footer>
+
+  <!-- Core JavaScript Audio & Visualizer Engine -->
+  <script>
+    // Frequencies Definition
+    const SOLFEGGIO_DATA = [
+      { hz: 174, name: 'Foundation', chakra: 'Root Earth', attr: 'Deep physical grounding & tension relief' },
+      { hz: 285, name: 'Cognitive Reset', chakra: 'Vital Force', attr: 'Cellular blueprint & neural regeneration' },
+      { hz: 396, name: 'Liberation', chakra: 'Root', attr: 'Dissolving guilt, fear & hesitation' },
+      { hz: 417, name: 'Transmutation', chakra: 'Sacral', attr: 'Undoing stagnant loops & facilitating creative change' },
+      { hz: 432, name: 'Sovereign Core', chakra: 'Heart Core', attr: 'Cosmic harmonic & natural biological resonance' },
+      { hz: 528, name: 'Transformation', chakra: 'Solar Plexus', attr: 'DNA repair, mental clarity & miraculous flow' },
+      { hz: 639, name: 'Harmonic Bridge', chakra: 'Higher Heart', attr: 'Compassion, relationship resonance & balance' },
+      { hz: 741, name: 'Awakened Voice', chakra: 'Throat', attr: 'Intuitive expression & sovereign truth' },
+      { hz: 852, name: 'Spiritual Order', chakra: 'Third Eye', attr: 'Clearing mental fog & awakening vision' },
+      { hz: 963, name: 'Crown Transcendence', chakra: 'Crown Apex', attr: 'Pure superconscious awareness & golden light' },
+    ];
+
+    // State
+    let audioCtx = null;
+    let masterGain = null;
+    let masterTuning = 432;
+    let currentWaveform = 'sine';
+    let selectedHz = 432;
+    let selectedBinauralOffset = 10;
+    let isDronePlaying = false;
+    let droneOscLeft = null;
+    let droneOscRight = null;
+    let droneGain = null;
+    let isSustainOn = false;
+
+    // Visualizer variables
+    let analyser = null;
+    let animFrame = null;
+
+    // Initialize Audio
+    function initAudio() {
+      if (!audioCtx) {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        audioCtx = new AudioContextClass();
+        masterGain = audioCtx.createGain();
+        masterGain.gain.setValueAtTime(0.75, audioCtx.currentTime);
+
+        analyser = audioCtx.createAnalyser();
+        analyser.fftSize = 256;
+        masterGain.connect(analyser);
+        analyser.connect(audioCtx.destination);
+
+        startVisualizer();
+      }
+      if (audioCtx.state === 'suspended') {
+        audioCtx.resume();
+      }
+    }
+
+    // Render Solfeggio Grid
+    function renderSolfeggioGrid() {
+      const grid = document.getElementById('frequencies-grid');
+      grid.innerHTML = '';
+
+      SOLFEGGIO_DATA.forEach(item => {
+        const card = document.createElement('div');
+        card.className = `freq-card ${item.hz === selectedHz ? 'selected' : ''}`;
+        card.onclick = () => selectFrequency(item.hz);
+
+        card.innerHTML = `
+          <div class="freq-card-top">
+            <div class="freq-hz">${item.hz} <span style="font-size: 11px; font-family: var(--font-mono); color: var(--accent);">HZ</span></div>
+            <span class="freq-badge">${item.chakra}</span>
+          </div>
+          <div class="freq-name">${item.name}</div>
+          <div class="freq-attr">${item.attr}</div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    function selectFrequency(hz) {
+      selectedHz = hz;
+      const data = SOLFEGGIO_DATA.find(d => d.hz === hz);
+      if (data) {
+        document.getElementById('current-title-label').textContent = `${data.hz} Hz • ${data.name}`;
+        document.getElementById('current-desc-label').textContent = data.attr;
+        document.getElementById('drone-playing-title').textContent = `${data.hz} Hz • ${data.name}`;
+        document.getElementById('drone-playing-meta').textContent = `${data.hz} Hz Base + ${selectedBinauralOffset.toFixed(1)} Hz Brainwave Beat`;
+        document.getElementById('canvas-freq-indicator').textContent = `${data.hz}.0 HZ • ${currentWaveform.toUpperCase()} HARMONIC`;
+      }
+      renderSolfeggioGrid();
+
+      if (isDronePlaying) {
+        updateDroneOscillators();
+      } else {
+        playTonePreview(hz);
+      }
+    }
+
+    function setBinauralBeat(offset, element) {
+      selectedBinauralOffset = offset;
+      document.querySelectorAll('.binaural-btn').forEach(btn => btn.classList.remove('active'));
+      if (element) element.classList.add('active');
+
+      document.getElementById('drone-playing-meta').textContent = `${selectedHz} Hz Base + ${selectedBinauralOffset.toFixed(1)} Hz Brainwave Beat`;
+
+      if (isDronePlaying) {
+        updateDroneOscillators();
+      }
+    }
+
+    function setMasterTuning(tune) {
+      masterTuning = tune;
+      document.getElementById('btn-tune-432').classList.toggle('active', tune === 432);
+      document.getElementById('btn-tune-440').classList.toggle('active', tune === 440);
+    }
+
+    function setWaveform(wave) {
+      currentWaveform = wave;
+      document.getElementById('wave-sine').classList.toggle('active', wave === 'sine');
+      document.getElementById('wave-triangle').classList.toggle('active', wave === 'triangle');
+      document.getElementById('canvas-freq-indicator').textContent = `${selectedHz}.0 HZ • ${currentWaveform.toUpperCase()} HARMONIC`;
+      if (isDronePlaying) {
+        updateDroneOscillators();
+      }
+    }
+
+    function updateMasterVolume(val) {
+      initAudio();
+      masterGain.gain.setValueAtTime(parseFloat(val), audioCtx.currentTime);
+      document.getElementById('vol-display-val').textContent = `${Math.round(val * 100)}%`;
+    }
+
+    // Toggle continuous drone
+    function toggleContinuousDrone() {
+      initAudio();
+
+      if (isDronePlaying) {
+        stopDrone();
+      } else {
+        startDrone();
+      }
+    }
+
+    function startDrone() {
+      if (isDronePlaying) return;
+
+      droneGain = audioCtx.createGain();
+      droneGain.gain.setValueAtTime(0.001, audioCtx.currentTime);
+      droneGain.gain.exponentialRampToValueAtTime(0.65, audioCtx.currentTime + 1.2);
+
+      // Stereo splitter for binaural beats
+      const merger = audioCtx.createChannelMerger(2);
+
+      droneOscLeft = audioCtx.createOscillator();
+      droneOscLeft.type = currentWaveform;
+      droneOscLeft.frequency.setValueAtTime(selectedHz, audioCtx.currentTime);
+      droneOscLeft.connect(merger, 0, 0); // Left channel
+
+      droneOscRight = audioCtx.createOscillator();
+      droneOscRight.type = currentWaveform;
+      droneOscRight.frequency.setValueAtTime(selectedHz + selectedBinauralOffset, audioCtx.currentTime);
+      droneOscRight.connect(merger, 0, 1); // Right channel
+
+      merger.connect(droneGain);
+      droneGain.connect(masterGain);
+
+      droneOscLeft.start();
+      droneOscRight.start();
+
+      isDronePlaying = true;
+      document.getElementById('btn-master-play').classList.add('playing');
+      document.getElementById('play-btn-text').textContent = 'Stop Resonator';
+      document.getElementById('audio-status-label').textContent = 'Live Resonating';
+    }
+
+    function stopDrone() {
+      if (!isDronePlaying) return;
+
+      if (droneGain) {
+        droneGain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 0.6);
+        setTimeout(() => {
+          if (droneOscLeft) { droneOscLeft.stop(); droneOscLeft.disconnect(); }
+          if (droneOscRight) { droneOscRight.stop(); droneOscRight.disconnect(); }
+          if (droneGain) { droneGain.disconnect(); }
+          droneOscLeft = null;
+          droneOscRight = null;
+          droneGain = null;
+        }, 650);
+      }
+
+      isDronePlaying = false;
+      document.getElementById('btn-master-play').classList.remove('playing');
+      document.getElementById('play-btn-text').textContent = 'Start Resonator';
+      document.getElementById('audio-status-label').textContent = 'Engine Ready';
+    }
+
+    function updateDroneOscillators() {
+      if (!isDronePlaying) return;
+      droneOscLeft.type = currentWaveform;
+      droneOscRight.type = currentWaveform;
+      droneOscLeft.frequency.exponentialRampToValueAtTime(selectedHz, audioCtx.currentTime + 0.1);
+      droneOscRight.frequency.exponentialRampToValueAtTime(selectedHz + selectedBinauralOffset, audioCtx.currentTime + 0.1);
+    }
+
+    // Play short harmonic preview tone
+    function playTonePreview(hz) {
+      initAudio();
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+
+      osc.type = currentWaveform;
+      osc.frequency.setValueAtTime(hz, audioCtx.currentTime);
+
+      gain.gain.setValueAtTime(0.001, audioCtx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.5, audioCtx.currentTime + 0.05);
+      gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.9);
+
+      osc.connect(gain);
+      gain.connect(masterGain);
+
+      osc.start();
+      osc.stop(audioCtx.currentTime + 0.95);
+    }
+
+    // Apply Presets
+    function applyPreset(hz, binaural, wave, title) {
+      selectFrequency(hz);
+      setWaveform(wave);
+      const btn = Array.from(document.querySelectorAll('.binaural-btn')).find(b => b.textContent.includes(`${binaural}.0`));
+      setBinauralBeat(binaural, btn);
+      if (!isDronePlaying) {
+        toggleContinuousDrone();
+      }
+    }
+
+    // Sacred Lotus Chime
+    function playSacredChime() {
+      initAudio();
+      const freqs = [432, 648, 864, 1296];
+      freqs.forEach((f, idx) => {
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(f, audioCtx.currentTime);
+
+        const startTime = audioCtx.currentTime + idx * 0.12;
+        gain.gain.setValueAtTime(0.001, startTime);
+        gain.gain.exponentialRampToValueAtTime(0.3 / (idx + 1), startTime + 0.04);
+        gain.gain.exponentialRampToValueAtTime(0.0001, startTime + 3.2);
+
+        osc.connect(gain);
+        gain.connect(masterGain);
+
+        osc.start(startTime);
+        osc.stop(startTime + 3.4);
+      });
+    }
+
+    // Visualizer Canvas Drawing Loop
+    function startVisualizer() {
+      const canvas = document.getElementById('visualizer-canvas');
+      const ctx = canvas.getContext('2d');
+      const bufferLength = analyser.frequencyBinCount;
+      const dataArray = new Uint8Array(bufferLength);
+
+      function resize() {
+        canvas.width = canvas.offsetWidth * window.devicePixelRatio;
+        canvas.height = canvas.offsetHeight * window.devicePixelRatio;
+        ctx.scale(window.devicePixelRatio, window.devicePixelRatio);
+      }
+      window.addEventListener('resize', resize);
+      resize();
+
+      function draw() {
+        animFrame = requestAnimationFrame(draw);
+        analyser.getByteTimeDomainData(dataArray);
+
+        const width = canvas.offsetWidth;
+        const height = canvas.offsetHeight;
+
+        ctx.fillStyle = '#050505';
+        ctx.fillRect(0, 0, width, height);
+
+        // Center line
+        ctx.strokeStyle = 'rgba(255, 255, 255, 0.05)';
+        ctx.beginPath();
+        ctx.moveTo(0, height / 2);
+        ctx.lineTo(width, height / 2);
+        ctx.stroke();
+
+        // Waveform ribbon
+        ctx.lineWidth = 2.5;
+        ctx.strokeStyle = isDronePlaying ? '#F27D26' : '#666';
+        ctx.shadowBlur = isDronePlaying ? 12 : 0;
+        ctx.shadowColor = '#F27D26';
+
+        ctx.beginPath();
+        const sliceWidth = width / bufferLength;
+        let x = 0;
+
+        for (let i = 0; i < bufferLength; i++) {
+          const v = dataArray[i] / 128.0;
+          const y = (v * height) / 2;
+
+          if (i === 0) {
+            ctx.moveTo(x, y);
+          } else {
+            ctx.lineTo(x, y);
+          }
+          x += sliceWidth;
+        }
+
+        ctx.lineTo(width, height / 2);
+        ctx.stroke();
+        ctx.shadowBlur = 0;
+      }
+
+      draw();
+    }
+
+    // Lotus Piano Implementation
+    const PIANO_NOTES = [
+      { note: 'C', octave: 4, isSharp: false, hotkey: 'A', midi: 60 },
+      { note: 'C#', octave: 4, isSharp: true, hotkey: 'W', midi: 61 },
+      { note: 'D', octave: 4, isSharp: false, hotkey: 'S', midi: 62 },
+      { note: 'D#', octave: 4, isSharp: true, hotkey: 'E', midi: 63 },
+      { note: 'E', octave: 4, isSharp: false, hotkey: 'D', midi: 64 },
+      { note: 'F', octave: 4, isSharp: false, hotkey: 'F', midi: 65 },
+      { note: 'F#', octave: 4, isSharp: true, hotkey: 'T', midi: 66 },
+      { note: 'G', octave: 4, isSharp: false, hotkey: 'G', midi: 67 },
+      { note: 'G#', octave: 4, isSharp: true, hotkey: 'Y', midi: 68 },
+      { note: 'A', octave: 4, isSharp: false, hotkey: 'H', midi: 69 },
+      { note: 'A#', octave: 4, isSharp: true, hotkey: 'U', midi: 70 },
+      { note: 'B', octave: 4, isSharp: false, hotkey: 'J', midi: 71 },
+      { note: 'C', octave: 5, isSharp: false, hotkey: 'K', midi: 72 },
+      { note: 'D', octave: 5, isSharp: false, hotkey: 'L', midi: 74 },
+      { note: 'E', octave: 5, isSharp: false, hotkey: ';', midi: 76 },
+    ];
+
+    function midiToFreq(midi) {
+      return masterTuning * Math.pow(2, (midi - 69) / 12);
+    }
+
+    function renderPiano() {
+      const container = document.getElementById('piano-keyboard');
+      container.innerHTML = '';
+
+      let whiteCount = 0;
+      PIANO_NOTES.forEach((k) => {
+        if (!k.isSharp) whiteCount++;
+      });
+
+      let currentWhiteIndex = 0;
+
+      PIANO_NOTES.forEach((k) => {
+        const el = document.createElement('div');
+        const freq = midiToFreq(k.midi);
+
+        if (k.isSharp) {
+          el.className = 'key-black';
+          const leftPercent = (currentWhiteIndex / whiteCount) * 100 - 2.8;
+          el.style.left = `${leftPercent}%`;
+        } else {
+          el.className = 'key-white';
+          currentWhiteIndex++;
+        }
+
+        el.id = `key-${k.hotkey}`;
+        el.innerHTML = `
+          <span class="key-label">${k.note}</span>
+          <span class="key-hotkey">[${k.hotkey}]</span>
+        `;
+
+        el.onmousedown = () => playPianoNote(freq, el);
+        el.ontouchstart = (e) => { e.preventDefault(); playPianoNote(freq, el); };
+
+        container.appendChild(el);
+      });
+    }
+
+    function playPianoNote(freq, element) {
+      initAudio();
+
+      if (element) {
+        element.classList.add('active');
+        setTimeout(() => element.classList.remove('active'), 200);
+      }
+
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+
+      osc.type = 'triangle';
+      osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+
+      const duration = isSustainOn ? 4.5 : 1.8;
+      gain.gain.setValueAtTime(0.001, audioCtx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.6, audioCtx.currentTime + 0.02);
+      gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + duration);
+
+      osc.connect(gain);
+      gain.connect(masterGain);
+
+      osc.start();
+      osc.stop(audioCtx.currentTime + duration + 0.1);
+    }
+
+    function toggleSustain() {
+      isSustainOn = !isSustainOn;
+      const btn = document.getElementById('sustain-btn');
+      btn.textContent = `Sustain: ${isSustainOn ? 'ON' : 'OFF'}`;
+      btn.style.borderColor = isSustainOn ? 'var(--accent)' : 'var(--card-border)';
+      btn.style.color = isSustainOn ? 'var(--accent)' : 'inherit';
+    }
+
+    function playArpeggio() {
+      const chord = [60, 64, 67, 71, 72, 76, 74, 67, 64];
+      chord.forEach((midi, idx) => {
+        setTimeout(() => {
+          const freq = midiToFreq(midi);
+          const noteObj = PIANO_NOTES.find(n => n.midi === midi);
+          const el = noteObj ? document.getElementById(`key-${noteObj.hotkey}`) : null;
+          playPianoNote(freq, el);
+        }, idx * 240);
+      });
+    }
+
+    // Keyboard Hotkey Listener
+    window.addEventListener('keydown', (e) => {
+      const key = e.key.toUpperCase();
+      const match = PIANO_NOTES.find(n => n.hotkey.toUpperCase() === key);
+      if (match) {
+        const freq = midiToFreq(match.midi);
+        const el = document.getElementById(`key-${match.hotkey}`);
+        playPianoNote(freq, el);
+      }
+    });
+
+    // Kinetic Spinner Logic
+    let spinnerAngle = 0;
+    let spinnerVel = 0;
+    let isDragging = false;
+    let lastMouseAngle = 0;
+    let totalRotations = 0;
+    let spinnerTimerSeconds = 0;
+    let timerInterval = null;
+
+    const spinnerEl = document.getElementById('spinner-element');
+
+    spinnerEl.addEventListener('mousedown', (e) => {
+      isDragging = true;
+      lastMouseAngle = getAngle(e.clientX, e.clientY);
+      if (!timerInterval) {
+        timerInterval = setInterval(() => {
+          spinnerTimerSeconds++;
+          const mins = String(Math.floor(spinnerTimerSeconds / 60)).padStart(2, '0');
+          const secs = String(spinnerTimerSeconds % 60).padStart(2, '0');
+          document.getElementById('spinner-timer').textContent = `${mins}:${secs}`;
+        }, 1000);
+      }
+    });
+
+    window.addEventListener('mousemove', (e) => {
+      if (!isDragging) return;
+      const currentAngle = getAngle(e.clientX, e.clientY);
+      let delta = currentAngle - lastMouseAngle;
+      if (delta > Math.PI) delta -= Math.PI * 2;
+      if (delta < -Math.PI) delta += Math.PI * 2;
+      spinnerVel = delta * 45;
+      lastMouseAngle = currentAngle;
+    });
+
+    window.addEventListener('mouseup', () => { isDragging = false; });
+
+    function getAngle(x, y) {
+      const rect = spinnerEl.getBoundingClientRect();
+      const cx = rect.left + rect.width / 2;
+      const cy = rect.top + rect.height / 2;
+      return Math.atan2(y - cy, x - cx);
+    }
+
+    function updateSpinnerPhysics() {
+      requestAnimationFrame(updateSpinnerPhysics);
+      if (!isDragging) {
+        spinnerVel *= 0.985; // Natural friction
+      }
+      if (Math.abs(spinnerVel) > 0.05) {
+        spinnerAngle += spinnerVel;
+        totalRotations += Math.abs(spinnerVel) / 360;
+        document.getElementById('spinner-rotations').textContent = Math.floor(totalRotations);
+      }
+      spinnerEl.style.transform = `rotate(${spinnerAngle}deg)`;
+      const currentRpm = Math.round(Math.abs(spinnerVel) * 60 / 6);
+      document.getElementById('spinner-rpm').textContent = `${currentRpm} RPM`;
+    }
+    updateSpinnerPhysics();
+
+    // Tab Switching
+    function switchTab(tabId) {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.view-content').forEach(v => v.classList.remove('active'));
+
+      document.getElementById(`tab-${tabId}`).classList.add('active');
+      document.getElementById(`view-${tabId}`).classList.add('active');
+    }
+
+    // Download standalone file for GitHub Pages
+    function downloadSelfFile() {
+      const htmlContent = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+      const blob = new Blob([htmlContent], { type: 'text/html' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'index.html';
+      a.click();
+    }
+    document.getElementById('btn-export-standalone').onclick = downloadSelfFile;
+
+    // First load execution
+    renderSolfeggioGrid();
+    renderPiano();
+  </script>
+</body>
+</html>
